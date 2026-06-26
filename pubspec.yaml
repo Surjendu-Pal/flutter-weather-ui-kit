@@ -1,0 +1,19 @@
+name: flutter_weather_ui_kit
+description: A weather app UI starter kit with sample forecast cards and mobile-friendly layout.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
